@@ -1,0 +1,250 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>laba6</name>
+    </assembly>
+    <members>
+        <member name="T:Lab6.IMeow">
+            <summary>
+            Интерфейс для объектов, способных мяукать.
+            </summary>
+        </member>
+        <member name="M:Lab6.IMeow.Meow">
+            <summary>
+            Метод для мяуканья.
+            </summary>
+        </member>
+        <member name="T:Lab6.Cat">
+            <summary>
+            Класс Кот, реализующий интерфейс IMeow.
+            </summary>
+        </member>
+        <member name="P:Lab6.Cat.Name">
+            <summary>
+            Имя кота.
+            </summary>
+        </member>
+        <member name="P:Lab6.Cat.MeowCount">
+            <summary>
+            Сколько раз кот помяукал.
+            </summary>
+        </member>
+        <member name="M:Lab6.Cat.#ctor(System.String)">
+            <summary>
+            Конструктор кота с указанием имени.
+            </summary>
+            <param name="name">Имя кота.</param>
+        </member>
+        <member name="M:Lab6.Cat.ToString">
+            <summary>
+            Приведение кота к строке.
+            </summary>
+            <returns>Строка вида "кот: Имя".</returns>
+        </member>
+        <member name="M:Lab6.Cat.Meow">
+            <summary>
+            Мяукает один раз.
+            </summary>
+        </member>
+        <member name="M:Lab6.Cat.Meow(System.Int32)">
+            <summary>
+            Мяукает N раз.
+            </summary>
+            <param name="n">Количество мяуканий.</param>
+        </member>
+        <member name="T:Lab6.MeowHelper">
+            <summary>
+            Класс-помощник для работы с мяукающими объектами.
+            </summary>
+        </member>
+        <member name="M:Lab6.MeowHelper.MakeMeow(System.Collections.Generic.IEnumerable{Lab6.IMeow})">
+            <summary>
+            Вызывает метод Meow у каждого объекта из коллекции.
+            </summary>
+            <param name="meowers">Коллекция объектов, реализующих IMeow.</param>
+        </member>
+        <member name="T:Lab6.ToyCat">
+            <summary>
+            Класс игрушечного кота, реализующего IMeow.
+            </summary>
+        </member>
+        <member name="P:Lab6.ToyCat.Name">
+            <summary>
+            Имя игрушечного кота.
+            </summary>
+        </member>
+        <member name="M:Lab6.ToyCat.#ctor(System.String)">
+            <summary>
+            Конструктор игрушечного кота.
+            </summary>
+            <param name="name">Имя игрушки.</param>
+        </member>
+        <member name="M:Lab6.ToyCat.Meow">
+            <summary>
+            Мяукает игрушка.
+            </summary>
+        </member>
+        <member name="T:Lab6.IFraction">
+            <summary>
+            Интерфейс для работы с дробями.
+            </summary>
+        </member>
+        <member name="P:Lab6.IFraction.Value">
+            <summary>
+            Вещественное значение дроби.
+            </summary>
+        </member>
+        <member name="M:Lab6.IFraction.SetNumerator(System.Int32)">
+            <summary>
+            Устанавливает числитель дроби.
+            </summary>
+            <param name="numerator">Новое значение числителя.</param>
+        </member>
+        <member name="M:Lab6.IFraction.SetDenominator(System.Int32)">
+            <summary>
+            Устанавливает знаменатель дроби.
+            </summary>
+            <param name="denominator">Новое значение знаменателя (>0).</param>
+        </member>
+        <member name="T:Lab6.Fraction">
+            <summary>
+            Класс Дробь, поддерживающий арифметику и клонирование.
+            </summary>
+        </member>
+        <member name="P:Lab6.Fraction.Numerator">
+            <summary>
+            Числитель дроби.
+            </summary>
+        </member>
+        <member name="P:Lab6.Fraction.Denominator">
+            <summary>
+            Знаменатель дроби (должен быть > 0).
+            </summary>
+        </member>
+        <member name="P:Lab6.Fraction.Value">
+            <summary>
+            Вещественное значение дроби (кэшируется).
+            </summary>
+        </member>
+        <member name="M:Lab6.Fraction.#ctor(System.Int32,System.Int32)">
+            <summary>
+            Конструктор дроби.
+            </summary>
+            <param name="numerator">Числитель.</param>
+            <param name="denominator">Знаменатель (>0).</param>
+        </member>
+        <member name="M:Lab6.Fraction.ToString">
+            <summary>
+            Строковое представление дроби.
+            </summary>
+            <returns>Строка вида "числитель/знаменатель".</returns>
+        </member>
+        <member name="M:Lab6.Fraction.op_Addition(Lab6.Fraction,Lab6.Fraction)">
+            <summary>
+            Сложение дробей.
+            </summary>
+        </member>
+        <member name="M:Lab6.Fraction.op_Subtraction(Lab6.Fraction,Lab6.Fraction)">
+            <summary>
+            Вычитание дробей.
+            </summary>
+        </member>
+        <member name="M:Lab6.Fraction.op_Multiply(Lab6.Fraction,Lab6.Fraction)">
+            <summary>
+            Умножение дробей.
+            </summary>
+        </member>
+        <member name="M:Lab6.Fraction.op_Division(Lab6.Fraction,Lab6.Fraction)">
+            <summary>
+            Деление дробей.
+            </summary>
+        </member>
+        <member name="M:Lab6.Fraction.op_Addition(Lab6.Fraction,System.Int32)">
+            <summary>
+            Сложение дроби с целым числом.
+            </summary>
+        </member>
+        <member name="M:Lab6.Fraction.op_Subtraction(Lab6.Fraction,System.Int32)">
+            <summary>
+            Вычитание целого числа из дроби.
+            </summary>
+        </member>
+        <member name="M:Lab6.Fraction.op_Multiply(Lab6.Fraction,System.Int32)">
+            <summary>
+            Умножение дроби на целое число.
+            </summary>
+        </member>
+        <member name="M:Lab6.Fraction.op_Division(Lab6.Fraction,System.Int32)">
+            <summary>
+            Деление дроби на целое число.
+            </summary>
+        </member>
+        <member name="M:Lab6.Fraction.Equals(System.Object)">
+            <summary>
+            Сравнение дробей на равенство.
+            </summary>
+        </member>
+        <member name="M:Lab6.Fraction.GetHashCode">
+            <summary>
+            Хэш-код дроби.
+            </summary>
+        </member>
+        <member name="M:Lab6.Fraction.Clone">
+            <summary>
+            Клонирует дробь.
+            </summary>
+        </member>
+        <member name="M:Lab6.Fraction.SetNumerator(System.Int32)">
+            <summary>
+            Устанавливает числитель дроби.
+            </summary>
+        </member>
+        <member name="M:Lab6.Fraction.SetDenominator(System.Int32)">
+            <summary>
+            Устанавливает знаменатель дроби (>0).
+            </summary>
+        </member>
+        <member name="M:Lab6.Fraction.Sum(Lab6.Fraction)">
+            <summary>
+            Суммирует текущую дробь с другой дробью.
+            </summary>
+        </member>
+        <member name="M:Lab6.Fraction.Div(Lab6.Fraction)">
+            <summary>
+            Делит текущую дробь на другую дробь.
+            </summary>
+        </member>
+        <member name="M:Lab6.Fraction.Minus(System.Int32)">
+            <summary>
+            Вычитает целое число из текущей дроби.
+            </summary>
+        </member>
+        <member name="T:Lab6.Program">
+            <summary>
+            Основной класс программы с меню для работы с котами и дробями.
+            </summary>
+        </member>
+        <member name="M:Lab6.Program.Main">
+            <summary>
+            Главная точка входа программы.
+            Показывает главное меню выбора задачи и запускает соответствующие методы.
+            </summary>
+        </member>
+        <member name="M:Lab6.Program.CatsMenu">
+            <summary>
+            Меню работы с котами.
+            Позволяет:
+            - посмотреть готовый пример с котами и игрушками,
+            - создать своих котов и игрушки и заставить их мяукать.
+            </summary>
+        </member>
+        <member name="M:Lab6.Program.FractionsMenu">
+            <summary>
+            Меню работы с дробями.
+            Позволяет:
+            - посмотреть готовый пример всех функций дробей,
+            - проверить работу дробей с вводом своих значений.
+            </summary>
+        </member>
+    </members>
+</doc>

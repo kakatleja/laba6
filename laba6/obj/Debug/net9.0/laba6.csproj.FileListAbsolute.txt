@@ -1,0 +1,16 @@
+C:\Users\Шалопай\Desktop\C#\laba6\bin\Debug\net9.0\laba6.exe
+C:\Users\Шалопай\Desktop\C#\laba6\bin\Debug\net9.0\laba6.deps.json
+C:\Users\Шалопай\Desktop\C#\laba6\bin\Debug\net9.0\laba6.runtimeconfig.json
+C:\Users\Шалопай\Desktop\C#\laba6\bin\Debug\net9.0\laba6.dll
+C:\Users\Шалопай\Desktop\C#\laba6\bin\Debug\net9.0\laba6.pdb
+C:\Users\Шалопай\Desktop\C#\laba6\obj\Debug\net9.0\laba6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Шалопай\Desktop\C#\laba6\obj\Debug\net9.0\laba6.AssemblyInfoInputs.cache
+C:\Users\Шалопай\Desktop\C#\laba6\obj\Debug\net9.0\laba6.AssemblyInfo.cs
+C:\Users\Шалопай\Desktop\C#\laba6\obj\Debug\net9.0\laba6.csproj.CoreCompileInputs.cache
+C:\Users\Шалопай\Desktop\C#\laba6\obj\Debug\net9.0\laba6.dll
+C:\Users\Шалопай\Desktop\C#\laba6\obj\Debug\net9.0\refint\laba6.dll
+C:\Users\Шалопай\Desktop\C#\laba6\obj\Debug\net9.0\laba6.pdb
+C:\Users\Шалопай\Desktop\C#\laba6\obj\Debug\net9.0\laba6.genruntimeconfig.cache
+C:\Users\Шалопай\Desktop\C#\laba6\obj\Debug\net9.0\ref\laba6.dll
+C:\Users\Шалопай\Desktop\C#\laba6\bin\Debug\net9.0\laba6.xml
+C:\Users\Шалопай\Desktop\C#\laba6\obj\Debug\net9.0\laba6.xml
